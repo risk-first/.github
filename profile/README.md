@@ -68,7 +68,7 @@ Any engineering practice manages some risks while potentially introducing others
 ## 📗 Risk-First Software Development — Second Edition
 
 <a href="https://riskfirst.org/Risk-First-Second-Edition">
-  <img src="https://github.com/risk-first/website/blob/master/static/img/Cover_Image_Second_Edition.jpeg?raw=true" alt="Risk-First Software Development: Second Edition" width="150" align="right" />
+  <img src="https://riskfirst.org/img/Cover_Image_Second_Edition.jpg" alt="Risk-First Software Development: Second Edition" width="150" align="right" />
 </a>
 
 The second edition is now available through the **Pragmatic Bookshelf** — and you can [get it for free](https://riskfirst.org/Risk-First-Second-Edition) by sharing it on LinkedIn or X.
@@ -79,14 +79,6 @@ It brings together the complete Risk-First framework in a structured, comprehens
 - A full taxonomy of software development risks
 - Analysis of major methodologies through a risk lens
 - Practical techniques for de-risking projects
-
----
-
-## 🗂️ Repositories
-
-| Repository | Description |
-|---|---|
-| [risk-first/website](https://github.com/risk-first/website) | Source for riskfirst.org — articles, diagrams, and the full body of work |
 
 ---
 
